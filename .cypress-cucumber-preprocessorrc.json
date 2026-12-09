@@ -1,0 +1,5 @@
+{
+  "stepDefinitions": [
+    "Cypress/StepsDefinitions/**/*.{js,mjs,ts,tsx}"
+  ]
+}
